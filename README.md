@@ -1,9 +1,8 @@
-## Hi there 👋
-# I'm [S.A.M.] Shamsuri
-
+# Hi there 👋I'm [S.A.M.] Shamsuri
 Backend and systems-focused developer interested in offline data systems, graph-based routing, and infrastructure automation.
 
 🔭 I’m currently working on building projects involving transit routing, data processing, and system reliability.
+
 🌱 I’m currently learning REST API design, Backend architecture, System reliability, Scalable data processing.
 
 Trying to make computers behave predictably in an unpredictable world.
